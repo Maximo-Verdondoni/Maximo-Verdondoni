@@ -8,7 +8,7 @@
 </h2>
 
 <p align="center">
-  <strong>Data Scientist | Machine Learning & End-to-End Data Pipelines</strong><br>
+  <strong>Data Scientist | Machine Learning & End-to-End Lakehouse Pipelines</strong><br>
   Rosario, Argentina 🇦🇷
 </p>
 
@@ -21,9 +21,9 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 Pursuing a **B.S. in Data Science** at *Universidad Austral* (GPA: **9.67/10**).
+- 🎓 Pursuing a **B.S. in Data Science** at *Universidad Austral* (GPA: **9.68/10**).
 - 🏆 **1st Place** at the *Ford Innovation Challenge III* (Ford Argentina) & **3rd Place** at *"Tu tiempo, tu Mundial"* (Universidad Austral).
-- ⚙️ Focused on building **ML pipelines**, interpretable predictive models, REST API deployments, and end-to-end BI architectures.
+- ⚙️ Focused on building **end-to-end Lakehouse & ML pipelines**, interpretable predictive models, REST API deployments, and governed BI architectures.
 - 📚 Certified by **MITx** in *Machine Learning with Python (6.86x)* and *Probability – The Science of Uncertainty and Data (6.431x)*.
 
 ---
@@ -32,6 +32,7 @@
 
 | Project | Highlight & Impact | Core Stack |
 | :--- | :--- | :--- |
+| **[US Flights Medallion Lakehouse & MLOps](https://github.com/Maximo-Verdondoni/Vuelos_Databricks_tpf)** | End-to-end Medallion pipeline over **5.8M flights** + 2 REST APIs in Azure Databricks (Star Schema, Unity Catalog, Service Principals) and decoupled ML Job (`@champion` registry, **1.7x PR-AUC** over random baseline). | `Azure Databricks` `PySpark` `Delta Lake` `MLflow` |
 | **Ford Ranger Churn Prediction** | 🥇 **1st Place – Ford Innovation Challenge III.** Modular monthly scoring pipeline (leakage-free) over 60k+ vehicles, achieving a **1.86x Lift** on 2nd service retention. | `Python` `LightGBM` `SHAP` `Pytest` |
 | **[World Cup 2026 Match Recommender](https://github.com/Maximo-Verdondoni/Recomendation-System-WorldCup2026)** | 🥉 **3rd Place – Universidad Austral.** Deterministic recommender prioritizing 72 group-stage matches using ELO ratings, market values, and PCA. | `Python` `Web Scraping` `PCA` |
 | **Accommodation Segmentation (Despegar)** | Unsupervised ML clustering and Data Storytelling on accommodation datasets, presented directly to Despegar's Data team. | `Python` `Scikit-learn` `Seaborn` |
@@ -46,6 +47,12 @@
 ![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+
+**Big Data, Cloud & MLOps**  
+![Databricks](https://img.shields.io/badge/Azure_Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD4?style=for-the-badge&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
 
 **Machine Learning & Analytics**  
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
